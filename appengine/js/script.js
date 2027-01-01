@@ -777,7 +777,7 @@ myApp.controller('trackcontroller', function($scope, $timeout, $window, $locatio
       $scope.submit(false, false);
     }
     $scope.set_task_id(task.task_id);
-    $scope.time = task.actual;
+    $scope.time = task.actual * 1000; // API seconds to timer milliseconds
     $scope.estimate = Math.floor(task.estimate / 60);
     $scope.name = task.name;
     $scope.actual_mins = Math.floor(task.actual / 60);
